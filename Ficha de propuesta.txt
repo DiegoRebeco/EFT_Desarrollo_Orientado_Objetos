@@ -1,0 +1,24 @@
+﻿Integrantes: Diego Rebeco
+
+
+MarcialEspecial es un taller de clases donde se enseñan artes marciales. Hoy se registran en papel las clases grupales y clases privadas lo que ha generado problemas en el cobro, asignación incorrecta de clases y pérdida de información. Se necesita una aplicación de escritorio para registrar a los estudiantes con sus respectivas clases, conocer el estado de la clase y cálculo del costo estimado
+
+
+Elemento principal, sus datos comunes y sus tipos: Clase Marcial, con duración en meses (de 2 a 6) y arte marcial. Clase Individual, con prueba de ingreso (aprobado/reprobado) y sala privada(sí/no). Clase Grupal, con duración del sparring en minutos (de 1 a 3) y N° integrantes (mínimo 1, máximo 8)
+
+
+Valor calculado y regla de cálculo de cada tipo: costo estimado. Grupal: 20.000, menos 5.000 si el número de integrantes es menor a 4. Individual: 25.000, menos 10.000 si el estudiante es cinturón rojo o negro, más 5.000 si el estudiante tiene sala privada. El método usado se llama “CalcularCosto()” y devuelve el costo base de la respectiva clase
+
+
+Comportamiento común y tipos que lo comparten: el nombre de la interfaz sería “Validación”, y su método sería revisar si las clases son válidas, en caso de no serlo, no permitirá si registro. Grupal: si tiene mínimo 2 integrantes. Individual: si la prueba de ingreso está aprobada
+
+
+Entidad relacionada y sus datos: estudiante. RUT (VARCHAR2, 12345678-9), nombre, apellido, edad(de 20 a 25), cinturón(blanco, rojo y negro), experiencia en arte marcial(años)
+(Todos los nombres y RUTs utilizados son ficticios e inventados, cualquier similitud con algo real es mera coincidencia)
+Identificador único: formato y dos ejemplos válidos: código clase, Individual: CI-## (ej: CI-01, CI-02). Grupal CU-## (ej: CU-01, CU-02). El código lo ingresa el usuario y no se puede modificar una vez 
+
+
+Valores del estado de la clase, en orden: inscripción, en curso, graduación. Inicia en inscripción y cambia dependiendo de los meses en clases (de 0 a 2 es la inscripción, de 3 a 7 es en curso y en 8 es graduación)
+
+
+Para las variantes: variante R4: Descuento por cantidad (estudiante con tres o más clases: 10 % de descuento en el costo de cada una) e I1
