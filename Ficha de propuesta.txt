@@ -4,18 +4,22 @@ MarcialEspecial es un taller de clases donde se enseñan artes marciales. Hoy se
 
 Elemento principal, sus datos comunes y sus tipos: Clase Marcial, con duración en meses (de 2 a 6), meses cursados(equivalente a duración meses) y arte marcial. Clase Individual, con prueba de ingreso (aprobado/reprobado) y sala privada(sí/no). Clase Grupal, con duración del sparring en minutos (de 1 a 3) y N° integrantes (de 2 a 8)
 
+
 Valor calculado y regla de cálculo de cada tipo: costo estimado. Grupal: 20.000, menos 5.000 si el número de integrantes es menor a 4. Individual: 25.000 más 5.000 si el estudiante tiene sala privada. El método se llama “CalcularCosto()”, devuelve el costo base(int) de la respectiva clase con o sin descuento, dependiendo de si el descuento se aplicó
 
 
 Comportamiento común y tipos que lo comparten: el nombre de la interfaz sería “Validable”, y su método sería revisar si las clases son válidas con esValida(), retornando la clase, en caso de no serlo, no permitirá su registro. Grupal: si tiene mínimo 2 integrantes. Individual: si la prueba de ingreso está aprobada(True). Si es reprobada(False), se rechaza con un mensaje al estudiante de la clase individual
 
-Entidad relacionada y sus datos: estudiante. RUT (VARCHAR2, 12345678-9), nombre, apellido, edad(de 20 a 25), cinturón(blanco, rojo y negro), experiencia en arte marcial(años). Un estudiante puede tener varias clases
 
+Entidad relacionada y sus datos: estudiante. RUT (VARCHAR2, 12345678-9), nombre, apellido, edad(de 20 a 25), cinturón(blanco, rojo y negro), experiencia en arte marcial en años(no puede ser más de 5). Un estudiante puede tener varias clases
 (Todos los nombres y RUTs utilizados son ficticios e inventados, cualquier similitud con algo real es mera coincidencia)
+
+
 Identificador único: formato y dos ejemplos válidos: código clase, Individual: CI-## (ej: CI-01, CI-02). Grupal CU-## (ej: CU-01, CU-02). El código lo ingresa el usuario y no se puede modificar una vez registrado 
+
 
 Valores del estado de la clase, en orden: inscripción, en curso, graduación. Inicia en inscripción y cambia dependiendo de los meses cursados (de 0 a 2 es la inscripción, de 3 a 5 es en curso y en 6 es graduación)
 
-Para las variantes: variante R4: Descuento por cantidad (estudiante con tres o más clases: 10 % de descuento en el costo de cada una, modifica el costo reduciendo en 10% el costo base en caso de que hayan estudiantes con 3 o más clases) e I1 (Tema acorde al contexto: deben integrar un diseño simple con colores y tonalidades acorde al contexto desarrollado)
 
+Para las variantes: variante R4: Descuento por cantidad (estudiante con tres o más clases: 10 % de descuento en el costo de cada una, modifica el costo reduciendo en 10% el costo base en caso de que hayan estudiantes con 3 o más clases) e I1 (Tema acorde al contexto: deben integrar un diseño simple con colores y tonalidades acorde al contexto desarrollado)
 Excepciones: datos con rangos (duración meses, duración sparring, integrantes), formato rut, códigos con campos obligatorios
